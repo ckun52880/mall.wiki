@@ -6,4 +6,5 @@
 * [Docker入门笔记](https://github.com/macrozheng/mall/blob/master/document/reference/docker.md)
 * [Linux常用命令](https://github.com/macrozheng/mall/blob/master/document/reference/linux.md)
 * [Mysql常用命令](https://github.com/macrozheng/mall/blob/master/document/reference/mysql.md)
+* [设置IDEA快捷键为Eclipse风格](https://github.com/macrozheng/mall/blob/master/document/reference/shortcut.md)
 
