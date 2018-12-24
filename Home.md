@@ -2,6 +2,7 @@
 
 * [Windows下的环境搭建](https://github.com/macrozheng/mall/blob/master/document/reference/deploy-windows.md)
 * [Docker下的环境搭建](https://github.com/macrozheng/mall/blob/master/document/docker/docker-deploy.md)
+* [mall数据库结构(PowerDesigner打开mall.pdm)](https://github.com/macrozheng/mall/tree/master/document/pdm)
 * [Windows下的elk环境搭建](https://github.com/macrozheng/mall/blob/master/document/elk/elk.md)
 * [Docker入门笔记](https://github.com/macrozheng/mall/blob/master/document/reference/docker.md)
 * [Linux常用命令](https://github.com/macrozheng/mall/blob/master/document/reference/linux.md)
