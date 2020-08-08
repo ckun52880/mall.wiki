@@ -2,8 +2,8 @@
 
 * [Windows下的环境搭建](http://www.macrozheng.com/#/deploy/mall_deploy_windows)
 * [Docker下的环境搭建](http://www.macrozheng.com/#/deploy/mall_deploy_docker)
-* [mall数据库结构(PowerDesigner打开mall.pdm)](https://github.com/macrozheng/mall/tree/master/document/pdm)
-* [mall功能结构说明](https://github.com/macrozheng/mall/blob/master/document/reference/function.md)
+* [mall架构及功能概览](http://www.macrozheng.com/#/foreword/mall_foreword_01)
+* [mall数据库表结构概览](http://www.macrozheng.com/#/database/mall_database_overview)
 * [Windows下的ELK环境搭建](http://www.macrozheng.com/#/technology/mall_tiny_elk)
 * [Docker入门手册](http://www.macrozheng.com/#/reference/docker)
 * [Linux常用命令](http://www.macrozheng.com/#/reference/linux)
